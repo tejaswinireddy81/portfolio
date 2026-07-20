@@ -129,7 +129,7 @@
   <div class="hero-grid"></div>
   <div class="hero-content">
     <div class="hero-tag">Open to Opportunities</div>
-    <h1><span class="h1-muted">Hi, I'm</span><br><span class="h1-accent">P Tejaswini</span><br><span class="h1-muted">Full-Stack Dev</span></h1>
+    <h1><span class="h1-muted">Hi, I'm</span><br><span class="h1-accent">P Tejaswini</span></h1>
     <p class="hero-desc">Computer Science student building production-grade systems with React, FastAPI & ML. CGPA 9.12 — I write code that works, scales, and impresses.</p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View Projects →</a>
@@ -138,7 +138,7 @@
   </div>
   <div class="hero-stats">
     <div class="stat-card"><div class="stat-num">9.12</div><div class="stat-label">CGPA</div></div>
-    <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Projects</div></div>
+    <div class="stat-card"><div class="stat-num">4+</div><div class="stat-label">Projects</div></div>
     <div class="stat-card"><div class="stat-num">93%</div><div class="stat-label">AI Accuracy</div></div>
   </div>
 </section>
@@ -147,17 +147,18 @@
   <div class="about-grid">
     <div class="about-visual fade-up">
       <div class="avatar-ring"><div class="avatar-inner">PT</div></div>
-      <div class="avatar-badge"><strong>9.12</strong>CGPA · 3rd Year</div>
+      <div class="avatar-badge"><strong>9.12</strong>CGPA · Student</div>
     </div>
     <div class="about-text fade-up">
       <div class="section-tag">About Me</div>
       <h2 class="section-title">Engineer &<br>Problem Solver</h2>
-      <p>I'm a third-year CS student at AMC Engineering College, Bangalore, passionate about building end-to-end systems that solve real-world problems.</p>
-      <p>From facial recognition attendance systems to AI forensic identification — I love tackling challenges that require both technical depth and creative thinking.</p>
+      <p>I'm a CS student at AMC Engineering College, Bangalore, passionate about building end-to-end systems that solve real-world problems.</p>
+      <p>From facial recognition attendance systems to AI forensic identification and IMU-based activity sensing — I love tackling challenges that require both technical depth and creative thinking.</p>
       <p>When I'm not coding, I'm exploring machine learning research, studying algorithms, and building things that make processes faster and smarter.</p>
       <div class="about-chips">
         <span class="chip">Full-Stack Dev</span><span class="chip">Machine Learning</span>
         <span class="chip">Computer Vision</span><span class="chip">API Design</span><span class="chip">Data Analysis</span>
+        <span class="chip">Embedded Systems</span>
       </div>
     </div>
   </div>
@@ -171,10 +172,11 @@
   <div class="skills-grid">
     <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(124,109,250,0.1);">💻</div><h3>Languages</h3><div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span><span class="skill-tag">Java</span><span class="skill-tag">C</span></div></div>
     <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(6,214,160,0.1);">🎨</div><h3>Frontend</h3><div class="skill-tags"><span class="skill-tag">React.js</span><span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span></div></div>
-    <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(255,107,107,0.1);">⚙️</div><h3>Backend</h3><div class="skill-tags"><span class="skill-tag">FastAPI</span><span class="skill-tag">JWT Auth</span><span class="skill-tag">REST APIs</span></div></div>
+    <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(255,107,107,0.1);">⚙️</div><h3>Backend</h3><div class="skill-tags"><span class="skill-tag">FastAPI</span><span class="skill-tag">Flask</span><span class="skill-tag">JWT Auth</span><span class="skill-tag">REST APIs</span></div></div>
     <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(250,199,117,0.1);">🗄️</div><h3>Databases</h3><div class="skill-tags"><span class="skill-tag">MySQL</span><span class="skill-tag">MongoDB</span></div></div>
-    <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(124,109,250,0.1);">🤖</div><h3>ML / AI</h3><div class="skill-tags"><span class="skill-tag">scikit-learn</span><span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span><span class="skill-tag">CNN Models</span></div></div>
+    <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(124,109,250,0.1);">🤖</div><h3>ML / AI</h3><div class="skill-tags"><span class="skill-tag">scikit-learn</span><span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span><span class="skill-tag">CNN Models</span><span class="skill-tag">Random Forest</span></div></div>
     <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(6,214,160,0.1);">🛠️</div><h3>Core CS</h3><div class="skill-tags"><span class="skill-tag">DSA</span><span class="skill-tag">OOP</span><span class="skill-tag">DBMS</span><span class="skill-tag">Git</span></div></div>
+    <div class="skill-cat fade-up"><div class="skill-cat-icon" style="background:rgba(255,107,107,0.1);">📟</div><h3>Embedded / IoT</h3><div class="skill-tags"><span class="skill-tag">ESP32</span><span class="skill-tag">MPU6050</span><span class="skill-tag">Sensor Fusion</span></div></div>
   </div>
 </section>
 
@@ -185,47 +187,52 @@
     <p class="section-sub">Real-world systems with measurable impact — not just tutorials.</p>
   </div>
   <div class="projects-grid">
+    <div class="project-card featured fade-up">
+      <div>
+        <div class="project-num">01</div>
+        <div class="project-title">Orthosync — AI Smart Knee Caliper</div>
+        <div class="project-desc">Major project: an AI-powered smart knee caliper for human activity recognition built on IMU sensor data. Full ML pipeline from preprocessing to feature extraction, model training, and real-time prediction, integrated with an ESP32-based hardware prototype.</div>
+        <div class="project-metrics">
+          <span class="metric">~83% accuracy</span>
+          <span class="metric">Real-time classification</span>
+          <span class="metric">ESP32 hardware prototype</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-tag">Python</span><span class="stack-tag">scikit-learn</span><span class="stack-tag">ESP32</span><span class="stack-tag">Flask</span><span class="stack-tag">MPU6050</span>
+        </div>
+      </div>
+      <div style="background:var(--bg3);border-radius:12px;padding:2rem;display:flex;flex-direction:column;gap:1rem;border:1px solid var(--border);">
+        <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text3);font-weight:600;">Pipeline</div>
+        <div style="display:flex;flex-direction:column;gap:0.75rem;">
+          <div style="display:flex;align-items:center;gap:10px;font-size:0.85rem;color:var(--text2);"><span style="width:24px;height:24px;border-radius:50%;background:rgba(124,109,250,0.15);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700;flex-shrink:0;">1</span>IMU sensor data capture (MPU6050)</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:0.85rem;color:var(--text2);"><span style="width:24px;height:24px;border-radius:50%;background:rgba(124,109,250,0.15);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700;flex-shrink:0;">2</span>Preprocessing & feature extraction</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:0.85rem;color:var(--text2);"><span style="width:24px;height:24px;border-radius:50%;background:rgba(124,109,250,0.15);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700;flex-shrink:0;">3</span>Model training (Random Forest / Decision Tree)</div>
+          <div style="display:flex;align-items:center;gap:10px;font-size:0.85rem;color:var(--text2);"><span style="width:24px;height:24px;border-radius:50%;background:rgba(6,214,160,0.15);color:var(--accent3);display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700;flex-shrink:0;">4</span>Real-time classification on ESP32</div>
+        </div>
+      </div>
+    </div>
     <div class="project-card fade-up">
-      <div class="project-num">01</div>
+      <div class="project-num">02</div>
       <div class="project-title">Smart Attendance System</div>
       <div class="project-desc">Full-stack platform eliminating proxy attendance using QR codes, facial recognition, and GPS geolocation. Role-based access control with JWT auth.</div>
       <div class="project-stack" style="margin-top:1rem;"><span class="stack-tag">React.js</span><span class="stack-tag">FastAPI</span><span class="stack-tag">MySQL</span><span class="stack-tag">JWT</span><span class="stack-tag">Face Recognition</span></div>
     </div>
     <div class="project-card fade-up">
-      <div class="project-num">02</div>
+      <div class="project-num">03</div>
       <div class="project-title">Stock Market Prediction</div>
       <div class="project-desc">ML model predicting stock price trends using feature-engineered historical data. Evaluated with MSE and R² score; includes visual comparisons of predicted vs actual prices.</div>
       <div class="project-stack" style="margin-top:1rem;"><span class="stack-tag">Python</span><span class="stack-tag">Random Forest</span><span class="stack-tag">scikit-learn</span><span class="stack-tag">Pandas</span></div>
     </div>
-    <div class="project-card featured fade-up">
-      <div>
-        <div class="project-num">03</div>
-        <div class="project-title">AI Forensic Dental Identification System</div>
-        <div class="project-desc">CNN-powered system for dental identification that dramatically improved accuracy and slashed manual processing time. End-to-end pipeline from data ingestion to automated PDF reports.</div>
-        <div class="project-metrics">
-          <span class="metric">78% → 93% accuracy</span>
-          <span class="metric">4x faster processing</span>
-          <span class="metric">66% fewer false matches</span>
-        </div>
-        <div class="project-stack">
-          <span class="stack-tag">Python</span><span class="stack-tag">CNN</span><span class="stack-tag">Computer Vision</span><span class="stack-tag">Automation</span>
-        </div>
+    <div class="project-card fade-up">
+      <div class="project-num">04</div>
+      <div class="project-title">AI Forensic Dental Identification System</div>
+      <div class="project-desc">CNN-powered system for dental identification that dramatically improved accuracy and slashed manual processing time. End-to-end pipeline from data ingestion to automated PDF reports.</div>
+      <div class="project-metrics" style="margin-top:0.75rem;">
+        <span class="metric">78% → 93% accuracy</span>
+        <span class="metric">4x faster processing</span>
+        <span class="metric">66% fewer false matches</span>
       </div>
-      <div style="background:var(--bg3);border-radius:12px;padding:2rem;display:flex;flex-direction:column;gap:1rem;border:1px solid var(--border);">
-        <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text3);font-weight:600;">Impact Summary</div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:4px;font-size:0.8rem;color:var(--text2);"><span>Accuracy</span><span style="color:var(--accent3);">93%</span></div>
-          <div style="background:var(--border);border-radius:100px;height:6px;"><div style="width:93%;background:linear-gradient(90deg,var(--accent),var(--accent3));height:6px;border-radius:100px;"></div></div>
-        </div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:4px;font-size:0.8rem;color:var(--text2);"><span>Precision</span><span style="color:var(--accent3);">87%</span></div>
-          <div style="background:var(--border);border-radius:100px;height:6px;"><div style="width:87%;background:linear-gradient(90deg,var(--accent),var(--accent3));height:6px;border-radius:100px;"></div></div>
-        </div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:4px;font-size:0.8rem;color:var(--text2);"><span>Time Saved</span><span style="color:var(--accent3);">73%</span></div>
-          <div style="background:var(--border);border-radius:100px;height:6px;"><div style="width:73%;background:linear-gradient(90deg,var(--accent),var(--accent3));height:6px;border-radius:100px;"></div></div>
-        </div>
-      </div>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">CNN</span><span class="stack-tag">Computer Vision</span><span class="stack-tag">Automation</span></div>
     </div>
   </div>
 </section>
